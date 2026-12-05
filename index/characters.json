@@ -617,6 +617,12 @@
       "element": "fire",
       "weapon": "slash",
       "path": "character/barguest/03"
+    },
+    "04": {
+      "rarity": 4,
+      "element": "light",
+      "weapon": "snipe",
+      "path": "character/barguest/04"
     }
   },
   "barong": {
@@ -799,6 +805,12 @@
       "element": "all",
       "weapon": "knock",
       "path": "character/bohemio/02"
+    },
+    "03": {
+      "rarity": 4,
+      "element": "dark",
+      "weapon": "thrust",
+      "path": "character/bohemio/03"
     }
   },
   "boogeyman": {
@@ -1489,6 +1501,12 @@
       "element": "dark",
       "weapon": "thrust",
       "path": "character/garmr/02"
+    },
+    "03": {
+      "rarity": 5,
+      "element": "fire",
+      "weapon": "magic",
+      "path": "character/garmr/03"
     }
   },
   "girimekra": {
@@ -2521,6 +2539,12 @@
       "element": "fire",
       "weapon": "thrust",
       "path": "character/kimunkamui/02"
+    },
+    "03": {
+      "rarity": 5,
+      "element": "dark",
+      "weapon": "knock",
+      "path": "character/kimunkamui/03"
     }
   },
   "kirito": {
@@ -3375,6 +3399,20 @@
       "element": "all",
       "weapon": "slash",
       "path": "character/nyarlathotep/03"
+    }
+  },
+  "obatala": {
+    "01": {
+      "rarity": 3,
+      "element": "wood",
+      "weapon": "none",
+      "path": "character/obatala/01"
+    },
+    "02": {
+      "rarity": 4,
+      "element": "wood",
+      "weapon": "none",
+      "path": "character/obatala/02"
     }
   },
   "oguchimagami": {

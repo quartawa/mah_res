@@ -846,6 +846,34 @@
       "path": "character/werewolf/water"
     }
   },
+  "wondertoy": {
+    "rarity": 2,
+    "weapon": "thrust",
+    "dark": {
+      "path": "character/wondertoy/dark"
+    },
+    "wood": {
+      "path": "character/wondertoy/wood"
+    },
+    "evil": {
+      "path": "character/wondertoy/evil"
+    },
+    "fire": {
+      "path": "character/wondertoy/fire"
+    },
+    "hero": {
+      "path": "character/wondertoy/hero"
+    },
+    "light": {
+      "path": "character/wondertoy/light"
+    },
+    "water": {
+      "path": "character/wondertoy/water"
+    },
+    "world": {
+      "path": "character/wondertoy/world"
+    }
+  },
   "wraith": {
     "rarity": 2,
     "weapon": "shoot",
