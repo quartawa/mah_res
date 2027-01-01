@@ -1205,6 +1205,20 @@
       "path": "character/demiurge/02"
     }
   },
+  "dollysheep": {
+    "01": {
+      "rarity": 3,
+      "element": "light",
+      "weapon": "knock",
+      "path": "character/dollysheep/01"
+    },
+    "02": {
+      "rarity": 5,
+      "element": "light",
+      "weapon": "knock",
+      "path": "character/dollysheep/02"
+    }
+  },
   "duo": {
     "01": {
       "rarity": 3,
@@ -3879,6 +3893,12 @@
       "element": "wood",
       "weapon": "slash",
       "path": "character/sandayu/03"
+    },
+    "04": {
+      "rarity": 5,
+      "element": "fire",
+      "weapon": "shoot",
+      "path": "character/sandayu/04"
     }
   },
   "sanddragon": {
