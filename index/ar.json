@@ -975,6 +975,18 @@
         ],
         "path": "ar/ar_heracles_echo.png"
     },
+    "ar_himavat_jerseydevil": {
+        "jp_rawname": "ボーン・トゥ・クライム",
+        "rarity": 5,
+        "tag": [
+            "himavat",
+            "jerseydevil"
+        ],
+        "effect": {
+            "meteor_piece": "public"
+        },
+        "path": "ar/ar_himavat_jerseydevil.png"
+    },
     "ar_hippolytus_masanori": {
         "jp_rawname": "プリザーブドタイム",
         "rarity": 4,
